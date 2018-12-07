@@ -12,3 +12,10 @@ Contains:
 7. Identification Characteristics - **field_characteristics_for_identi**
 8. Habitat - **field_habitat**
 9. Diet - **field_diet**
+
+Fields in UI looks like this from old app:
+
+![](https://github.com/gumdal/IndianSnakes-iOS/raw/master/Wiki%20Resources/Fields1.png)
+
+
+![](https://github.com/gumdal/IndianSnakes-iOS/raw/master/Wiki%20Resources/Fields2.png)
