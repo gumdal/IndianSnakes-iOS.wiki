@@ -11,6 +11,7 @@ OAuth 1:
 The request must be part of URL. Here is an example from Postman client for listing page:
 
 Request:
+![](https://github.com/gumdal/IndianSnakes-iOS/raw/master/Wiki%20Resources/request.png)
 
 Response:
-
+![](https://github.com/gumdal/IndianSnakes-iOS/raw/master/Wiki%20Resources/response.png)
