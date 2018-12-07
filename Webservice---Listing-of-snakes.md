@@ -3,12 +3,12 @@ This webservice will fetch list of snakes from the IndianSnakes webserver applic
 The same webservice URL can be used to pull either XML or JSON format by specifying the format required right in front of the API. Example:
 
 Production Webservice URL: 
-http://www.indiansnakes.org/snakes_of_india/listing.json
-http://www.indiansnakes.org/snakes_of_india/listing.xml
+* http://www.indiansnakes.org/snakes_of_india/listing.json
+* http://www.indiansnakes.org/snakes_of_india/listing.xml
 
 Development Webservice URL:
-http://www.development.indiansnakes.org/snakes_of_india/listing.json
-http://www.development.indiansnakes.org/snakes_of_india/listing.xml
+* http://www.development.indiansnakes.org/snakes_of_india/listing.json
+* http://www.development.indiansnakes.org/snakes_of_india/listing.xml
 
 **Detailed Description**: 
 A listing webservice response for scrutiny:
